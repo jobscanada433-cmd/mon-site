@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canada Jobs | Recrutement International & Immigration Professionnelle</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            canada: {
+              red: '#D80621',
+              dark: '#A50419',
+              light: '#FFF1F2',
+            },
+            navy: {
+              900: '#0B132B',
+              800: '#1C2541',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hero-gradient {
+      background: linear-gradient(135deg, rgba(11, 19, 43, 0.92) 0%, rgba(28, 37, 65, 0.84) 60%, rgba(216, 6, 33, 0.78) 100%);
+    }
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 25px -5px rgba(11, 19, 43, 0.1), 0 8px 10px -6px rgba(11, 19, 43, 0.06);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-canada-red selection:text-white">
+
+  <!-- Bandeau supérieur d'information -->
+  <div class="bg-navy-900 text-white text-xs sm:text-sm py-2.5 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span><strong>Bureaux basés au Canada</strong> • Direction Générale : <strong>M. Arthur BOUMA</strong></span>
+      </div>
+      <div class="text-slate-300">
+        Frais d'ouverture de dossier : <span class="text-amber-300 font-bold">50 000 FCFA</span> (ou <span class="text-amber-300 font-bold">100 $ USD</span> pour la RD Congo)
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-canada-red flex items-center justify-center text-white shadow-md shadow-canada-red/30 group-hover:scale-105 transition">
+          <!-- Feuille d'érable SVG -->
+          <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+            <path d="M12 1L9.8 6.2L6.5 5.3L7.6 9.5L3.5 9L5.8 12.2L2.5 14L7.8 15.2L7 18.2L11.2 17.5V23H12.8V17.5L17 18.2L16.2 15.2L21.5 14L18.2 12.2L20.5 9L16.4 9.5L17.5 5.3L14.2 6.2L12 1Z"/>
+          </svg>
+        </div>
+        <div>
+          <span class="text-xl font-extrabold tracking-tight text-navy-900">CANADA <span class="text-canada-red">JOBS</span></span>
+          <p class="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Recrutement Afrique – Canada</p>
+        </div>
+      </a>
+
+      <!-- Menu Desktop -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-700">
+        <a href="#agence" class="hover:text-canada-red transition">L'Agence & Direction</a>
+        <a href="#secteurs" class="hover:text-canada-red transition">Secteurs</a>
+        <a href="#offres" class="hover:text-canada-red transition">Offres d'emploi</a>
+        <a href="#frais" class="hover:text-canada-red transition">Frais & Procédure</a>
+        <a href="#inscription" class="px-5 py-2.5 rounded-xl bg-canada-red text-white hover:bg-canada-dark transition shadow-md shadow-canada-red/20">
+          S'inscrire maintenant
+        </a>
+      </nav>
+
+      <!-- Bouton Mobile -->
+      <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-3 shadow-lg">
+      <a href="#agence" class="block py-2 font-semibold text-slate-700 hover:text-canada-red">L'Agence & Direction</a>
+      <a href="#secteurs" class="block py-2 font-semibold text-slate-700 hover:text-canada-red">Secteurs qui recrutent</a>
+      <a href="#offres" class="block py-2 font-semibold text-slate-700 hover:text-canada-red">Offres d'emploi</a>
+      <a href="#frais" class="block py-2 font-semibold text-slate-700 hover:text-canada-red">Frais d'inscription</a>
+      <a href="#inscription" class="block text-center py-3 rounded-xl bg-canada-red text-white font-bold">S'enregistrer en ligne</a>
+    </div>
+  </header>
+
+  <!-- Section Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=1920&q=80" alt="Ville de Toronto au Canada" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 hero-gradient"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 text-white space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-xs sm:text-sm font-semibold">
+            <span class="w-2 h-2 rounded-full bg-canada-red"></span>
+            Agence officielle basée au Canada • Recrutement International
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-extrabold leading-tight tracking-tight">
+            Votre carrière au <span class="text-rose-400">Canada</span> commence depuis l'Afrique.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+            Sous la direction de <strong>M. Arthur BOUMA</strong>, notre cabinet basé au Canada connecte directement les travailleurs qualifiés et motivés d'Afrique aux employeurs canadiens en pénurie de main-d'œuvre.
+          </p>
+
+          <!-- Encart Frais d'inscription Hero -->
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 sm:p-5 max-w-xl">
+            <div class="flex items-start gap-3.5">
+              <div class="p-2.5 rounded-xl bg-amber-400/20 text-amber-300 shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-white uppercase tracking-wide">Tarif unique d'inscription & d'étude de dossier</p>
+                <p class="text-lg sm:text-xl font-extrabold text-amber-300 mt-0.5">
+                  50 000 FCFA <span class="text-sm font-medium text-slate-200">pour toute l'Afrique</span>
+                </p>
+                <p class="text-sm text-rose-200 font-semibold mt-0.5">
+                  Soit 100 $ USD pour les candidats de la République Démocratique du Congo (RDC)
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#inscription" class="px-7 py-4 rounded-xl bg-canada-red hover:bg-canada-dark text-white font-bold text-center shadow-lg shadow-canada-red/30 transition">
+              Démarrer mon inscription
+            </a>
+            <a href="#offres" class="px-7 py-4 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-center backdrop-blur-sm border border-white/25 transition">
+              Voir les postes ouverts
+            </a>
+          </div>
+        </div>
+
+        <!-- Carte Visuelle Droite -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl p-4 shadow-2xl border border-slate-100">
+            <div class="relative rounded-2xl overflow-hidden h-64 sm:h-72">
+              <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=900&q=80" alt="Professionnelle africaine en entretien" class="w-full h-full object-cover" />
+              <div class="absolute bottom-3 left-3 right-3 bg-navy-900/90 backdrop-blur-md text-white p-3.5 rounded-xl">
+                <p class="text-xs text-rose-300 font-bold uppercase">Siège Social au Canada</p>
+                <p class="text-sm font-semibold">Traitement direct des contrats de travail & permis (EIMT / Mobilité Francophone)</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-3 gap-3 pt-4 text-center">
+              <div class="bg-slate-50 rounded-xl p-3">
+                <p class="text-xl sm:text-2xl font-extrabold text-navy-900">100%</p>
+                <p class="text-xs text-slate-500 font-medium">Basé au Canada</p>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-3">
+                <p class="text-xl sm:text-2xl font-extrabold text-canada-red">24h</p>
+                <p class="text-xs text-slate-500 font-medium">Réponse dossier</p>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-3">
+                <p class="text-xl sm:text-2xl font-extrabold text-navy-900">18+</p>
+                <p class="text-xs text-slate-500 font-medium">Pays couverts</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section À Propos & Direction (Arthur BOUMA + Bureaux au Canada) -->
+  <section id="agence" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Galerie Photos Canada & Équipe -->
+        <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+          <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=800&q=80" alt="Paysage et ville du Canada" class="rounded-2xl h-64 w-full object-cover shadow-md" />
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="Équipe de recrutement au bureau" class="rounded-2xl h-64 w-full object-cover shadow-md mt-6" />
+          <div class="col-span-2 bg-navy-900 text-white rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-lg">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-rose-400">Direction Générale</span>
+              <h3 class="text-xl font-extrabold mt-0.5">M. Arthur BOUMA</h3>
+              <p class="text-sm text-slate-300">Directeur de Canada Jobs • Bureaux situés au Canada</p>
+            </div>
+            <div class="px-4 py-2 rounded-xl bg-white/10 border border-white/15 text-xs font-semibold text-emerald-300">
+              ● Cabinet enregistré au Canada
+            </div>
+          </div>
+        </div>
+
+        <!-- Texte de présentation -->
+        <div class="lg:col-span-6 space-y-6">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-canada-light text-canada-red text-xs font-bold uppercase tracking-wider">
+            Pourquoi choisir Canada Jobs ?
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 leading-tight">
+            Un pont direct entre les employeurs canadiens et les talents africains
+          </h2>
+          <p class="text-slate-600 leading-relaxed">
+            Dirigée par <strong>M. Arthur BOUMA</strong>, l'agence <strong>Canada Jobs</strong> possède ses bureaux physiques directement au <strong>Canada</strong>. Cette proximité immédiate avec les entreprises canadiennes (Québec, Ontario, Alberta, Nouveau-Brunswick) nous permet de négocier des offres d'emploi réelles et conformes aux normes d'Immigration, Réfugiés et Citoyenneté Canada (IRCC).
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-rose-50 text-canada-red flex items-center justify-center font-bold shrink-0">1</div>
+              <div>
+                <h4 class="font-bold text-navy-900">Bureaux basés au Canada</h4>
+                <p class="text-sm text-slate-600">Nos conseillers travaillent directement auprès des employeurs canadiens pour valider chaque contrat de travail.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-rose-50 text-canada-red flex items-center justify-center font-bold shrink-0">2</div>
+              <div>
+                <h4 class="font-bold text-navy-900">Transparence totale sur les frais</h4>
+                <p class="text-sm text-slate-600">L'enregistrement officiel de votre candidature coûte <strong>50 000 FCFA</strong> (ou <strong>100 $ USD</strong> pour la République Démocratique du Congo).</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-rose-50 text-canada-red flex items-center justify-center font-bold shrink-0">3</div>
+              <div>
+                <h4 class="font-bold text-navy-900">Suivi personnalisé par notre direction</h4>
+                <p class="text-sm text-slate-600">Chaque profil inscrit est analysé par l'équipe de M. Arthur BOUMA et transmis aux entreprises partenaires.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Secteurs avec Images Professionnelles -->
+  <section id="secteurs" class="py-20 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-wider text-canada-red">Domaines prioritaires</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Les secteurs qui recrutent au Canada</h2>
+        <p class="text-slate-600 mt-3">Sélectionnez un domaine pour découvrir les opportunités disponibles pour les travailleurs internationaux.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Carte 1 : Santé -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 card-hover">
+          <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=80" alt="Secteur de la santé au Canada" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <span class="text-xs font-bold text-canada-red uppercase">Forte demande</span>
+            <h3 class="text-xl font-bold text-navy-900 mt-1">Santé & Aide-soignant</h3>
+            <p class="text-sm text-slate-600 mt-2">Infirmiers, préposés aux bénéficiaires, auxiliaires de santé en cliniques et résidences au Québec et en Ontario.</p>
+          </div>
+        </div>
+
+        <!-- Carte 2 : Construction & Génie -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 card-hover">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Construction et BTP au Canada" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <span class="text-xs font-bold text-canada-red uppercase">Recrutement continu</span>
+            <h3 class="text-xl font-bold text-navy-900 mt-1">Construction, BTP & Soudure</h3>
+            <p class="text-sm text-slate-600 mt-2">Maçons, charpentiers, soudeurs-assembleurs, électriciens et manœuvres spécialisés sur chantiers canadiens.</p>
+          </div>
+        </div>
+
+        <!-- Carte 3 : Transport & Logistique -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 card-hover">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Logistique et entrepôt au Canada" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <span class="text-xs font-bold text-canada-red uppercase">Postes immédiats</span>
+            <h3 class="text-xl font-bold text-navy-900 mt-1">Transport & Logistique</h3>
+            <p class="text-sm text-slate-600 mt-2">Chauffeurs poids lourds (Classe 1), caristes, préparateurs de commandes et gestionnaires d'entrepôts.</p>
+          </div>
+        </div>
+
+        <!-- Carte 4 : Hôtellerie & Restauration -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 card-hover">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" alt="Restauration et hôtellerie au Canada" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <span class="text-xs font-bold text-canada-red uppercase">Saisonnier & Permanent</span>
+            <h3 class="text-xl font-bold text-navy-900 mt-1">Hôtellerie & Restauration</h3>
+            <p class="text-sm text-slate-600 mt-2">Cuisiniers, boulangers-pâtissiers, réceptionnistes d'hôtel et personnel d'entretien dans les zones touristiques.</p>
+          </div>
+        </div>
+
+        <!-- Carte 5 : Agroalimentaire & Agriculture -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 card-hover">
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80" alt="Agriculture et agroalimentaire au Canada" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <span class="text-xs font-bold text-canada-red uppercase">Visa rapide</span>
+            <h3 class="text-xl font-bold text-navy-900 mt-1">Agriculture & Agroalimentaire</h3>
+            <p class="text-sm text-slate-600 mt-2">Ouvriers agricoles, opérateurs de transformation alimentaire et techniciens d'élevage au Canada.</p>
+          </div>
+        </div>
+
+        <!-- Carte 6 : Informatique & Ingénierie -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 card-hover">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Informatique et bureaux au Canada" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <span class="text-xs font-bold text-canada-red uppercase">Talents qualifiés</span>
+            <h3 class="text-xl font-bold text-navy-900 mt-1">Informatique & Administration</h3>
+            <p class="text-sm text-slate-600 mt-2">Développeurs, techniciens support IT, comptables et agents administratifs bilingues à Montréal et Toronto.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Offres d'Emploi -->
+  <section id="offres" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-canada-red">Opportunités actuelles</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-1">Offres d'emploi disponibles</h2>
+        </div>
+        <div>
+          <select id="filter-province" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-canada-red">
+            <option value="all">Toutes les provinces canadiennes</option>
+            <option value="Québec">Québec (Francophone)</option>
+            <option value="Ontario">Ontario</option>
+            <option value="Alberta">Alberta</option>
+            <option value="Nouveau-Brunswick">Nouveau-Brunswick</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="jobs-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Injecté par JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Frais d'Inscription & Procédure -->
+  <section id="frais" class="py-20 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-wider text-rose-400">Conditions officielles</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Frais d'inscription & Étapes de recrutement</h2>
+        <p class="text-slate-300 mt-3">Une tarification claire et adaptée selon votre pays de résidence en Afrique.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-16">
+        <!-- Tarif Zone FCFA -->
+        <div class="bg-navy-800 border border-white/15 rounded-3xl p-8 relative overflow-hidden">
+          <div class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold mb-4">
+            Afrique Centrale & Afrique de l'Ouest
+          </div>
+          <h3 class="text-xl font-bold">Candidats Zone FCFA</h3>
+          <p class="text-slate-400 text-sm mt-1">Cameroun, Côte d'Ivoire, Sénégal, Gabon, Congo-Brazzaville, Bénin, Togo, Mali, Burkina Faso...</p>
+          <div class="my-6">
+            <span class="text-4xl sm:text-5xl font-extrabold text-white">50 000</span>
+            <span class="text-xl font-bold text-amber-300 ml-1">FCFA</span>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-300 mb-6">
+            <li>✓ Enregistrement officiel dans la base Canada Jobs</li>
+            <li>✓ Mise aux normes canadiennes de votre CV</li>
+            <li>✓ Présentation directe aux employeurs au Canada</li>
+            <li>✓ Suivi administratif par l'équipe de M. Arthur BOUMA</li>
+          </ul>
+          <a href="#inscription" onclick="selectZone('FCFA')" class="block w-full py-3.5 rounded-xl bg-canada-red hover:bg-canada-dark text-white font-bold text-center transition">
+            Choisir l'inscription (50 000 FCFA)
+          </a>
+        </div>
+
+        <!-- Tarif RDC -->
+        <div class="bg-navy-800 border-2 border-amber-400/60 rounded-3xl p-8 relative overflow-hidden">
+          <div class="inline-block px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold mb-4">
+            Spécial République Démocratique du Congo
+          </div>
+          <h3 class="text-xl font-bold">Candidats RD Congo (RDC)</h3>
+          <p class="text-slate-400 text-sm mt-1">Kinshasa, Lubumbashi, Goma, Bukavu, Kisangani, Matadi et toutes les provinces de la RDC.</p>
+          <div class="my-6">
+            <span class="text-4xl sm:text-5xl font-extrabold text-amber-300">100 $</span>
+            <span class="text-xl font-bold text-white ml-1">USD</span>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-300 mb-6">
+            <li>✓ Enregistrement officiel dans la base Canada Jobs</li>
+            <li>✓ Mise aux normes canadiennes de votre CV</li>
+            <li>✓ Présentation directe aux employeurs au Canada</li>
+            <li>✓ Suivi administratif par l'équipe de M. Arthur BOUMA</li>
+          </ul>
+          <a href="#inscription" onclick="selectZone('RDC')" class="block w-full py-3.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-navy-900 font-extrabold text-center transition">
+            Choisir l'inscription RDC (100 $ USD)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Formulaire d'Enregistrement (Envoi direct à jobscanada433@gmail.com) -->
+  <section id="inscription" class="py-20 bg-slate-100">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+        <!-- En-tête du formulaire -->
+        <div class="bg-navy-900 text-white p-8 sm:p-10">
+          <span class="inline-block px-3 py-1 rounded-full bg-canada-red text-white text-xs font-bold uppercase tracking-wider mb-3">
+            Portail Officiel d'Enregistrement
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold">Formulaire d'inscription des candidats</h2>
+          <p class="text-slate-300 text-sm mt-2">
+            Remplissez soigneusement vos informations ci-dessous. Votre dossier sera transmis directement à la direction de <strong>Canada Jobs</strong> (M. Arthur BOUMA) pour traitement immédiat.
+          </p>
+        </div>
+
+        <!-- Formulaire connecté directement par email à jobscanada433@gmail.com -->
+        <form id="registration-form" action="https://formsubmit.co/jobscanada433@gmail.com" method="POST" class="p-8 sm:p-10 space-y-6">
+          <!-- Paramètres FormSubmit pour un email structuré -->
+          <input type="hidden" name="_subject" value="Nouvelle inscription candidat - CANADA JOBS" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="text" name="_honey" style="display:none" />
+
+          <!-- Rappel dynamique des frais selon le pays -->
+          <div id="fee-banner" class="p-4 rounded-2xl bg-amber-50 border border-amber-300 flex items-center justify-between gap-4">
+            <div>
+              <p class="text-xs font-bold uppercase text-amber-800">Frais d'inscription applicables à votre dossier</p>
+              <p id="fee-display" class="text-lg font-extrabold text-navy-900">50 000 FCFA (ou 100 $ USD pour la RD Congo)</p>
+            </div>
+            <span class="px-3 py-1 rounded-lg bg-amber-200/70 text-amber-900 text-xs font-bold shrink-0">Dossier Officiel</span>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Nom de famille *</label>
+              <input type="text" name="Nom" required placeholder="Ex: KAMGA" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-canada-red focus:border-canada-red outline-none" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Prénom(s) *</label>
+              <input type="text" name="Prenom" required placeholder="Ex: Jean-Baptiste" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-canada-red focus:border-canada-red outline-none" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Pays de résidence *</label>
+              <select id="pays-select" name="Pays" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-canada-red focus:border-canada-red outline-none">
+                <option value="">-- Sélectionnez votre pays --</option>
+                <option value="République Démocratique du Congo (100 $ USD)">République Démocratique du Congo (RDC) — 100 $ USD</option>
+                <option value="Cameroun (50 000 FCFA)">Cameroun — 50 000 FCFA</option>
+                <option value="Côte d'Ivoire (50 000 FCFA)">Côte d'Ivoire — 50 000 FCFA</option>
+                <option value="Sénégal (50 000 FCFA)">Sénégal — 50 000 FCFA</option>
+                <option value="Gabon (50 000 FCFA)">Gabon — 50 000 FCFA</option>
+                <option value="Congo-Brazzaville (50 000 FCFA)">Congo-Brazzaville — 50 000 FCFA</option>
+                <option value="Bénin (50 000 FCFA)">Bénin — 50 000 FCFA</option>
+                <option value="Togo (50 000 FCFA)">Togo — 50 000 FCFA</option>
+                <option value="Mali (50 000 FCFA)">Mali — 50 000 FCFA</option>
+                <option value="Burkina Faso (50 000 FCFA)">Burkina Faso — 50 000 FCFA</option>
+                <option value="Guinée (50 000 FCFA)">Guinée — 50 000 FCFA</option>
+                <option value="Tchad (50 000 FCFA)">Tchad — 50 000 FCFA</option>
+                <option value="Autre pays d'Afrique (50 000 FCFA / 100 $)">Autre pays d'Afrique</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Ville actuelle *</label>
+              <input type="text" name="Ville" required placeholder="Ex: Douala, Kinshasa, Abidjan..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-canada-red focus:border-canada-red outline-none" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Numéro WhatsApp / Téléphone (avec indicatif) *</label>
+              <input type="tel" name="Telephone_WhatsApp" required placeholder="Ex: +237 6XX XX XX XX ou +243 8XX..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-canada-red focus:border-canada-red outline-none" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Adresse E-mail *</label>
+              <input type="email" name="Email_Candidat" required placeholder="votre.email@exemple.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-canada-red focus:border-canada-red outline-none" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-3 gap-6">
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Âge *</label>
+              <input type="number" name="Age" min="18" max="60" required placeholder="Ex: 29" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-canada-red focus:border-canada-red outline-none" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Passeport valide ? *</label>
+              <select name="Passeport" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-canada-red outline-none">
+                <option value="Oui, passeport valide">Oui, j'ai un passeport valide</option>
+                <option value="En cours de renouvellement">En cours d'établissement</option>
+                <option value="Non, pas encore">Non, pas encore</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Années d'expérience *</label>
+              <select name="Experience" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-canada-red outline-none">
+                <option value="1 à 2 ans">1 à 2 ans</option>
+                <option value="3 à 5 ans">3 à 5 ans</option>
+                <option value="Plus de 5 ans">Plus de 5 ans</option>
+                <option value="Débutant motivé">Débutant motivé</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Secteur / Poste souhaité au Canada *</label>
+              <input type="text" id="poste-input" name="Poste_Souhaite" required placeholder="Ex: Chauffeur, Infirmier, Soudeur, Cuisinier..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-canada-red outline-none" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5">Niveau d'études / Diplôme *</label>
+              <input type="text" name="Diplome" required placeholder="Ex: Bac, Licence, CAP/BEP, Attestation..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-canada-red outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-bold text-slate-700 mb-1.5">Présentation de vos compétences & parcours professionnel *</label>
+            <textarea name="Parcours_Competences" rows="4" required placeholder="Décrivez brièvement votre métier actuel, vos compétences principales et vos motivations pour travailler au Canada..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-canada-red outline-none"></textarea>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <input type="checkbox" id="consent" name="Confirmation_Frais" value="Accepté (50 000 FCFA ou 100 $ USD RDC)" required class="mt-1 w-4 h-4 text-canada-red rounded border-slate-300 focus:ring-canada-red" />
+            <label for="consent" class="text-xs sm:text-sm text-slate-600">
+              Je certifie l'exactitude de mes informations et je confirme avoir pris connaissance que les frais officiels d'inscription auprès de <strong>Canada Jobs</strong> s'élèvent à <strong>50 000 FCFA</strong> (ou <strong>100 $ USD</strong> pour la République Démocratique du Congo).
+            </label>
+          </div>
+
+          <button type="submit" id="submit-btn" class="w-full py-4 rounded-xl bg-canada-red hover:bg-canada-dark text-white font-extrabold text-base sm:text-lg shadow-lg shadow-canada-red/30 transition flex items-center justify-center gap-2">
+            <span>Envoyer mon dossier d'inscription</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+            </svg>
+          </button>
+
+          <!-- Message de confirmation affiché après envoi AJAX -->
+          <div id="form-feedback" class="hidden p-5 rounded-2xl text-sm font-medium"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-900 text-slate-300 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-3 gap-10">
+        <div>
+          <div class="flex items-center gap-2.5 text-white font-extrabold text-xl">
+            <span class="w-8 h-8 rounded-lg bg-canada-red flex items-center justify-center">🍁</span>
+            CANADA JOBS
+          </div>
+          <p class="text-sm text-slate-400 mt-4 leading-relaxed">
+            Cabinet international de recrutement basé au <strong>Canada</strong>, dirigé par <strong>M. Arthur BOUMA</strong>. Accompagnement professionnel des candidats africains vers l'emploi au Canada.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold mb-4">Informations Officielles</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>• <strong>Siège Social :</strong> Bureaux basés au Canada</li>
+            <li>• <strong>Directeur Général :</strong> M. Arthur BOUMA</li>
+            <li>• <strong>Frais d'inscription :</strong> 50 000 FCFA</li>
+            <li>• <strong>Tarif RD Congo :</strong> 100 $ USD</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold mb-4">Contact Direct</h4>
+          <p class="text-sm text-slate-400">Service Recrutement & Admission :</p>
+          <a href="mailto:jobscanada433@gmail.com" class="inline-block mt-1 text-amber-300 font-bold hover:underline">
+            jobscanada433@gmail.com
+          </a>
+          <p class="text-xs text-slate-500 mt-4">
+            © 2026 Canada Jobs — Tous droits réservés.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script JavaScript -->
+  <script>
+    // Menu mobile
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Liste des offres d'emploi
+    const jobs = [
+      { title: "Préposé(e) aux bénéficiaires", province: "Québec", city: "Montréal", salary: "24,50 $ CAD / heure", type: "Temps plein • Contrat 2 ans" },
+      { title: "Soudeur-Assembleur Industriel", province: "Québec", city: "Québec", salary: "28,00 $ CAD / heure", type: "Temps plein • EIMT approuvé" },
+      { title: "Chauffeur Poids Lourd (Classe 1)", province: "Ontario", city: "Toronto", salary: "31,00 $ CAD / heure", type: "Temps plein • Longue distance" },
+      { title: "Cuisinier(ère) en Restauration", province: "Nouveau-Brunswick", city: "Moncton", salary: "21,00 $ CAD / heure", type: "Temps plein • Logement aidé" },
+      { title: "Ouvrier Agricole & Serre", province: "Alberta", city: "Calgary", salary: "20,50 $ CAD / heure", type: "Temps plein • Permanent" },
+      { title: "Mécanicien Engins Lourds", province: "Ontario", city: "Ottawa", salary: "33,50 $ CAD / heure", type: "Temps plein • Avantages sociaux" }
+    ];
+
+    const jobsGrid = document.getElementById('jobs-grid');
+    const filterProvince = document.getElementById('filter-province');
+
+    function renderJobs(province = 'all') {
+      const filtered = province === 'all' ? jobs : jobs.filter(j => j.province === province);
+      jobsGrid.innerHTML = filtered.map(job => `
+        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between card-hover">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-canada-light text-canada-red text-xs font-bold">${job.province}</span>
+              <span class="text-xs font-semibold text-slate-500">${job.city}</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-navy-900">${job.title}</h3>
+            <p class="text-sm font-bold text-emerald-700 mt-2">${job.salary}</p>
+            <p class="text-xs text-slate-500 mt-1">${job.type}</p>
+          </div>
+          <button onclick="applyForJob('${job.title.replace(/'/g, "\\'")} (${job.province})')" class="mt-6 w-full py-2.5 rounded-xl bg-navy-900 hover:bg-canada-red text-white text-sm font-bold transition">
+            Postuler à cette offre
+          </button>
+        </div>
+      `).join('');
+    }
+
+    renderJobs();
+    filterProvince.addEventListener('change', (e) => renderJobs(e.target.value));
+
+    // Pré-remplir le poste choisi dans le formulaire
+    function applyForJob(jobTitle) {
+      document.getElementById('poste-input').value = jobTitle;
+      document.getElementById('inscription').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Mise à jour dynamique du tarif affiché (50 000 FCFA vs 100 $ RDC)
+    const paysSelect = document.getElementById('pays-select');
+    const feeDisplay = document.getElementById('fee-display');
+
+    paysSelect.addEventListener('change', () => {
+      if (paysSelect.value.includes('République Démocratique du Congo')) {
+        feeDisplay.textContent = '100 $ USD (Tarif officiel République Démocratique du Congo)';
+      } else if (paysSelect.value !== '') {
+        feeDisplay.textContent = '50 000 FCFA (Tarif officiel d\'inscription)';
+      } else {
+        feeDisplay.textContent = '50 000 FCFA (ou 100 $ USD pour la RD Congo)';
+      }
+    });
+
+    function selectZone(zone) {
+      if (zone === 'RDC') {
+        paysSelect.value = 'République Démocratique du Congo (100 $ USD)';
+        feeDisplay.textContent = '100 $ USD (Tarif officiel République Démocratique du Congo)';
+      } else {
+        paysSelect.value = '';
+        feeDisplay.textContent = '50 000 FCFA (Tarif officiel d\'inscription)';
+      }
+    }
+
+    // Envoi du formulaire vers jobscanada433@gmail.com via AJAX FormSubmit
+    const form = document.getElementById('registration-form');
+    const submitBtn = document.getElementById('submit-btn');
+    const feedback = document.getElementById('form-feedback');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>Envoi de votre dossier en cours...</span>';
+
+      const formData = new FormData(form);
+
+      try {
+        const response = await fetch('https://formsubmit.co/ajax/jobscanada433@gmail.com', {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: formData
+        });
+
+        if (response.ok) {
+          feedback.className = 'p-5 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-900 text-sm font-medium';
+          feedback.innerHTML = `
+            <strong>✅ Votre inscription a bien été enregistrée !</strong><br/>
+            Vos informations ont été transmises directement à la direction de <strong>Canada Jobs</strong> (M. Arthur BOUMA — <em>jobscanada433@gmail.com</em>). Un conseiller basé au Canada vous contactera très rapidement sur WhatsApp ou par e-mail pour finaliser votre dossier (50 000 FCFA / 100 $ USD RDC).
+          `;
+          feedback.classList.remove('hidden');
+          form.reset();
+        } else {
+          throw new Error('Erreur réseau');
+        }
+      } catch (error) {
+        feedback.className = 'p-5 rounded-2xl bg-rose-50 border border-rose-300 text-rose-900 text-sm font-medium';
+        feedback.innerHTML = `
+          Une erreur technique est survenue lors de l'envoi automatique. Vous pouvez également nous transmettre directement votre candidature à <strong>jobscanada433@gmail.com</strong>.
+        `;
+        feedback.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>Envoyer mon dossier d\'inscription</span>';
+      }
+    });
+  </script>
+</body>
+</html>
